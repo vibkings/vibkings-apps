@@ -15,6 +15,9 @@ loads for anyone, and this is where it lives.
 /citylife/                 City Life
 /citylife/privacy.html     ← this URL goes in Play Console
 /citylife/terms.html
+/smilerpuzzle/             Smiler: The Legacy Puzzle
+/smilerpuzzle/privacy.html ← this URL goes in Play Console, and the game's Settings open it
+/smilerpuzzle/terms.html
 /suite/                    Vibkings Suite (business app, live at vibkings.com)
 /hub/                      Vibkings Business Hub (live at hub.vibkings.com)
 /docs/                     Vibkings Docs (pay-per-document app; a BUILD, see below)
